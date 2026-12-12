@@ -1,8 +1,6 @@
-## PidanUI & EggyUI 代码仓库存档站
+# PidanUI & EggyUI 代码仓库存档站
 
-## 组织简介
-
-欢迎来到 **PidanUI-EggyUI-Archive**。
+欢迎来到 **PidanUI & EggyUI 代码仓库存档站**。
 
 这是一个专门用于存放 **EggyUI** 和 **PidanUI** 历史遗留、已归档及不再维护的仓库的官方组织。
 
@@ -37,4 +35,4 @@
 ---
 *感谢所有曾经为 EggyUI 和 PidanUI 贡献过代码、提供过反馈的开发者与玩家。旧时代的代码已经封存，新时代的故事仍在继续。*
 
-*这份 README 由 AI 生成，内容可能不完全准确。*
+<!-- 这份 README 由 AI 生成，内容可能不完全准确。 -->
